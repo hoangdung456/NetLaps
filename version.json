@@ -1,7 +1,11 @@
 {
-  "version": "2.8.8",
-  "releaseDate": "2026-12-04",
-  "downloadUrl": "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Tutor_Update_v2.8.8.zip",
-  "studentDownloadUrl": "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Student_Update_v2.8.8.zip",
-  "changelog": "Bản cập nhật NetLaps v2.8.8 (04/12/2026):\n• [SỬA LỖI TRỌNG YẾU] Khắc phục triệt để tình trạng rớt kết nối / out dần máy Học sinh khi Giáo viên Trình chiếu màn hình (đặc biệt qua Wi-Fi hoặc phòng đông máy):\n  - Loại bỏ việc ngắt timeout giữa chừng khi đang ghi khung hình TCP khiến luồng dữ liệu bị lệch frame.\n  - Dùng hàng đợi 1-slot không chặn cho luồng trình chiếu video, tự bỏ khung hình cũ khi mạng chậm để không làm nghẽn kênh điều khiển.\n• [SỬA LỖI] Khắc phục lỗi 1 hoặc nhiều máy Học sinh bị ngắt kết nối khi Giáo viên bấm Dừng Trình chiếu và tối ưu FPS/chất lượng qua Wi-Fi.\n• [v2.8.7] Truyền thư mục hàng loạt, thu bài từ ổ đĩa/thư mục bất kỳ, tùy chỉnh thời gian tiết học."
+    "version":  "3.0.0",
+    "releaseDate":  "2026-12-07",
+    "downloadUrl":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Tutor_Update_v3.0.0.zip",
+    "downloadUrlX64":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Tutor_Update_v3.0.0_x64.zip",
+    "downloadUrlX86":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Tutor_Update_v3.0.0_x86.zip",
+    "studentDownloadUrl":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Student_Update_v3.0.0.zip",
+    "studentDownloadUrlX64":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Student_Update_v3.0.0_x64.zip",
+    "studentDownloadUrlX86":  "https://raw.githubusercontent.com/hoangdung456/NetLaps/main/NetLaps_Student_Update_v3.0.0_x86.zip",
+    "changelog":  "Bản Siêu Nâng Cấp NetLaps v3.0.0 (2026-12-07):\n• [1] BỘ CÀI ĐẶT GỘP DUY NHẤT (Kiểu NetSupport School): 2 phiên bản Win 7-11 (64-bit x64 \u0026 32-bit x86), chọn vai trò Học sinh / Giáo viên / Gateway / Cài đủ khi mở, hỗ trợ cài ngầm (/ROLE=student /ROOM=... /SECRET=...). Tương thích chéo 64-bit \u003c-\u003e 32-bit và Win 11 \u003c-\u003e Win 7 SP1.\n• [2] SẮC NÉT QUA WIFI \u0026 KẾT NỐI BỀN VỮNG: Nâng cấp PerMonitorV2 DPI, HighQualityBicubic + PNG Lossless khi đứng hình, dò đa card LAN/Wi-Fi, TCP KeepAlive \u0026 loại bỏ kẹt \u0027Chờ hình ảnh\u0027 / rớt kết nối.\n• [3] CỐ ĐỊNH VỊ TRÍ MÁY KHI BẬT LẠI \u0026 SỬA TRÀN NGANG: Khóa vị trí các ô khi máy con khởi động lại, sắp xếp tự nhiên \u0026 sửa lỗi tràn hàng ngang khi \u0027Tự động co giãn\u0027.\n• [4] GIAO DIỆN GỌN SẠCH: Lược bỏ nút trùng lặp, gom thao tác thẻ vào thanh hover nổi trực quan.\n• [5] TỔ CHỨC THI CHUẨN THÔNG TƯ 22/2021 \u0026 89/2026/TT-BGDĐT: Bắt buộc Họ tên + SBD + Ngày sinh, 100% không trùng mã đề, nhắc nhở mốc 5 phút cuối, chống thoát màn hình 2 lần (lần 1 cảnh báo GV, lần 2 tự động kết thúc \u0026 chấm điểm), niêm phong đáp án AES-256-GCM, lưu hộp thư thi Offline, chứng thực SHA-256 \u0026 xuất Excel (.xlsx) / Hồ sơ (.zip)."
 }
